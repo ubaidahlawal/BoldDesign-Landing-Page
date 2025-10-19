@@ -1,0 +1,108 @@
+:root {
+    --primary-color:#0E5B49;
+    --secondary-color:#E0D4BC;
+    --light-color: #FB8230;
+    ;
+}
+
+.register_btn {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.nav-section {
+    background-color: var(--secondary-color);
+} 
+
+.hero {
+    background-color: var(--secondary-color);
+}
+
+
+.hero-p {
+    font-size: 31px;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+.card_boxes {
+    background-color: var(--secondary-color);
+}
+
+.achievement_card {
+    background-color: var(--primary-color);
+}
+
+.text-btn {
+    background-color: var(--light-color);
+}
+
+h1 {
+    display: inline-block;
+}
+h1 .span {
+    display: block;
+    white-space: normal;
+}
+
+.e_commerse {
+    font-weight: 700;
+    font-size: 40px;
+
+}
+
+.bottom-image {
+    margin-top: 200px;
+}
+
+.div-btn {
+    background-color: var(--secondary-color);
+}
+
+.p-branding {
+    font-size: 25px;
+   
+}
+
+.testimonial-section {
+    position: relative;
+}
+
+.testimonial-content {
+    position: relative;
+}
+
+.p-lower {
+    margin-top: 60px;
+    font-size: 32px;
+    font-weight: 400;
+    
+}
+
+.p-down {
+    font-weight: 700;
+    font-size: 32px;
+    margin-top: 70px;
+}
+
+.testimoial_ {
+    background-color: radical-gradient(circle at center, rgba(255, 165, 0, 0.4) 0%, white 70%);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.footer-section {
+    background-color: var(--primary-color);
+}
+
+.spn {
+    color: var(--light-color);
+}
+
+.p-spn  {
+    font-size: 1.2rem;
+}
+
+.contact-column, .follow-column {
+    margin-left: -10px;
+}

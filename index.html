@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bold Design Landing Page</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="nav-section navbar navbar-expand-sm navbar-light">
+      <div class="container d-flex align-items-center justify-content-center">
+        <a class="navbar-brand"
+          ><img src="assets/BoldDesigns.png" alt="logo"
+        /></a>
+        <button
+          class="navbar-toggler d-lg-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapsibleNavId"
+          aria-controls="collapsibleNavId"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse g-4" id="collapsibleNavId">
+          <ul class="navbar-nav me-auto mt-2 mt-lg-0 ms-auto">
+            <li class="nav-item nav-link">
+              <a class="nav-link active" href="#" aria-current="page"
+                >Home <span class="visually-hidden">(current)</span></a
+              >
+            </li>
+            <li class="nav-item nav-link text-dark">
+              <a class="nav-link fw-medium" href="#">About Us</a>
+            </li>
+            <li class="nav-item nav-link text-dark">
+              <a class="nav-link fw-medium" href="#">Contact Us</a>
+            </li>
+            <li class="nav-item nav-link text-dark">
+              <a class="nav-link fw-medium" href="#">Services</a>
+            </li>
+          </ul>
+
+          <button class="btn px-5 btn-outline-dark rounded-4 me-3" type="login">
+            Login
+          </button>
+          <button class="register_btn btn px-5 rounded-4" type="register">
+            Register
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero py-5">
+      <div
+        class="container d-flex flex-column flex-lg-row align-items-center justify-content-between"
+      >
+        <div class="hero-text col-md-6">
+          <h1 class="fw-medium display-5 mb-3">
+            Crafting Exceptional Digital Experiences
+          </h1>
+          <p class="hero-p text-dark mb-4">
+            Creates impactful digital experiences with intuitive design, robust
+            development, and strong branding to drive business success.
+          </p>
+          <button class="register_btn btn px-3 rounded-3">Get Started</button>
+        </div>
+
+        <div class="hero-img col-md-6 mt-4 mt-lg-0 text-end">
+          <img
+            src="assets/image 6.png"
+            alt="Designer working"
+            class="img-fluid"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUSTED BRANDS -->
+
+    <section class="brands py-4 bg-light">
+      <div
+        class="container d-flex flex-wrap justify-content-center align-items-center gap-4"
+      >
+        <img src="assets/logos_google.png" alt="google logo" height="84px" />
+        <img src="assets/Frame 10.png" alt="amazon logo" height="84px" />
+        <img src="assets/Frame 11.png" alt="frame 11" height="84px" />
+        <img src="assets/Frame 12.png" alt="frame 12" height="84px" />
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="py-5">
+      <div class="container">
+        <h1 class="mb-4 fw-bold">Service Categories</h1>
+
+        <!-- THREE BOXES -->
+        <div class="container row g-4">
+          <div class="col-md-4">
+            <div class="card_boxes card text-center p-3 rounded-4">
+              <img
+                src="assets/Frame 14.png"
+                alt="frame14"
+                class="mx-auto mb-3"
+              />
+              <h3>UI/UX Design</h3>
+              <p class="mb-3">
+                We design user-friendly interfaces that enhance user experience.
+              </p>
+              <button
+                class="btn btn-outline-dark rounded-4 d-flex align-items-center justify-content-center mx-auto"
+              >
+                <span>Learn More</span>
+                <img src="assets/Icon.png" alt="icon" class="ms-2" />
+              </button>
+            </div>
+          </div>
+          <!-- SECOND CARD -->
+          <div class="col-md-4">
+            <div class="card_boxes card text-center p-3 rounded-4">
+              <img
+                src="assets/Frame 15.png"
+                alt="frame14"
+                class="mx-auto mb-3"
+              />
+              <h3>Web Development</h3>
+              <p class="mb-3">
+                Our team builds robust websites tailored to your business needs.
+              </p>
+              <button
+                class="btn btn-outline-dark rounded-4 d-flex align-items-center justify-content-center mx-auto"
+              >
+                <span>Learn More</span>
+                <img src="assets/Icon.png" alt="icon" class="ms-2" />
+              </button>
+            </div>
+        </div>
+       <!-- THIRD CARD -->
+       <div class="col-md-4">
+        <div class="card_boxes card text-center p-3 rounded-4">
+          <img
+            src="assets/Frame 16.png"
+            alt="frame16"
+            class="mx-auto mb-3"
+          />
+          <h3>Branding</h3>
+          <p class="mb-3">
+            We create cohesive brand identities that resonate with your audience.
+          </p>
+          <button
+            class="btn btn-outline-dark rounded-4 d-flex align-items-center justify-content-center mx-auto"
+          >
+            <span>Learn More</span>
+            <img src="assets/Icon.png" alt="icon" class="ms-2" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVMENTS -->
+     <section class="py-5">
+      <div class="container">
+      <div class="row g-4">
+     <!-- first box -->
+       <div class="col-md-3">
+       <div class="achievement_card card text-center p-3 rounded-3 d-flex flex-column justify-content-center" style="height: 300px;">
+       <img src="assets/Pen/24/Vector.png" alt="Pen" class="mx-auto mb-4">
+       <p class="mb-4 text-white">Completed Project</p>
+       <h3 class="mb-3 text-white">100 +</h3>
+       </div>
+       </div>
+
+       <!-- SECOND BOX -->
+       <div class="col-md-3">
+        <div class="achievement_card card text-center p-3 rounded-3 d-flex flex-column justify-content-center" style="height: 300px;">
+        <img src="assets/Vector.png" alt="vector" class="mx-auto mb-4">
+        <p class="mb-4 text-white">Customer Satisfaction</p>
+        <h3 class="mb-3 text-white">20 %</h3>
+        </div>
+        </div>
+
+        <!-- THIRD BOX -->
+
+        <div class="col-md-3">
+          <div class="achievement_card card text-center p-3 rounded-3 d-flex flex-column justify-content-center" style="height: 300px;">
+          <img src="assets/ic_outline-attach-money.png" alt="money" class="mx-auto mb-4">
+          <p class="mb-4 text-white">Raised by client</p>
+          <h3 class="mb-3 text-white">$ 10M</h3>
+          </div>
+          </div>
+         <!-- Fourth Box -->
+
+          <div class="col-md-3">
+            <div class="achievement_card card text-center p-3 rounded-3 d-flex flex-column justify-content-center" style="height: 300px;">
+            <img src="assets/Group.png" alt="group" class="mx-auto mb-4">
+            <p class="mb-4 text-white">Years in business</p>
+            <h3 class="mb-3 text-white">2 yrs</h3>
+            </div>
+            </div>
+      </div>
+      </div>
+     </section>
+      
+     <!-- FEATURED PROJECTS -->
+     <section class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+        <!-- TEXT -->
+        <div class="col-md-6">
+        <h1 class="fw-bold">Featured Projects</h1>
+        <p class="fw-400 fs-4">Check out the cool work we've done.
+           Our latest project highlights our design skills and innovative solutions. 
+          Explore the details to see our work in action.</p>
+          <button class="text-btn btn mb-2 rounded-4 text-white px-3 py-2 mt-4">
+            <img src="assets/Vector copy.png" alt="copy">
+            <span>UI/UX Design</span>
+          </button>
+          <h2 class="fw-bold  e_commerse mt-3">E-commerce <div class="mt-2">Website Redesign</div></h2>
+          <p class="fw-400 fs-3 mt-3">Revamped an online store to improve user engagement and sales.</p>
+          <button class="btn btn-outline-dark rounded-4 px-3 py-2 mb-2 mt-2">
+            <span>See full project</span>
+            <img src="assets/Icon.png" alt="icon">
+          </button>
+        </div> 
+        <!-- image column -->
+        <div class="col-md-6 text-center mt-5">
+          <img src="assets/image 7.png" alt="image 7" class="img-fluid bottom-image">
+        </div>
+        </div>
+      </div>
+     </section>
+
+     <!-- MOBILE APP SECTION -->
+     <section class="container row align-items-center justify-content-center py-5">
+     <div class="container d-flex flex-column flex-lg-row align-items-center my-5 ps-4 ps-lg-5">
+      <div class="container text-center p-3 col-md-6 mt-3 me-md-3 px-md-3">
+        <img src="assets/Frame 26085695.png" alt="frame" class="img-fluid">
+      </div>
+     <div class="col-md-6 mt-3 ms-md-3 mb-4 mb-md-0" style="gap: 1rem;">
+      <button class="btn text-btn text-white px-4 py-3 rounded-4 mb-2  d-flex align-items-center justify-content-start">
+        <img src="assets/Vector copy.png" alt="copy" class="me-2">
+        <span>UI/UX Design</span>
+      </button>
+      <h1 class="mt-2 fw-medium">Mobile App Design</h1>
+      <p class="mb-2 fw-400 fs-2">Developed a mobile app with a focus on intuitive
+         navigation and aesthetic appeal.</p>
+         <button class="btn btn-outline-dark rounded-4 px-3 py-2 mb-2 mt-2">
+          <span>See full project</span>
+          <img src="assets/Icon.png" alt="icon">
+        </button> 
+     </div>
+     </div>
+     </section>
+     <!-- FITNESS BRANDING SECTION -->
+     <section class="container row align-items-center justify-content-center py-5 gap-4">
+      <div class="d-flex flex-column flex-lg-row align-items-center my-5 ps-4 ps-lg-5">
+      <div class="container p-3 col-md-6 mt-3 ms-md-3 px-md-3 g-4">
+        <button class="div-btn btn mb-2 rounded-4 text-white px-3 py-2 mt-4">
+          <img src="assets/Vector copy.png" alt="copy">
+          <span>Fitness Branding</span>
+        </button>
+        <h2 class="fw-bold  e_commerse mt-3">Elevate Fitness<div class="mt-2">Branding</div></h2>
+        <p class="fw-400 p-branding mt-3">Created a vibrant and energetic brand identity for Elevate Fitness Studio,
+           encompassing a modern logo, bold color palette, and sleek typography.</p>
+        <button class="btn btn-outline-dark rounded-4 px-3 py-2 mb-2 mt-2">
+          <span>See full project</span>
+          <img src="assets/Icon.png" alt="icon">
+        </button>
+      </div> 
+        <!-- image -->
+      <div class="col-md-6 text-end">
+       <img src="assets/image 8.png" alt="image 8" class="img-fluid">
+      </div>
+      </div>
+      </div>
+     </section>
+     <!-- TESTIMONIAL SECTION -->
+     <div class="testimoial_">
+      <h2 class="fw-bold text-center mb-3">Testimonials</h2>
+
+      <section class="container my-5">
+        <div class="row align-items-start">
+
+        <div class="testimonial-image col-md-6" style="padding-left: 20px;">
+          <img src="assets/Frame 26085698.png" alt="image" class="img-fluid mt-2" style="margin-left: 20px; margin-bottom: 20px;">
+        </div>
+        
+        <div class="testimonial-content col-md-6 d-flex flex-column justify-content-start">
+        <p class="p-lower mb-2">The team at BoldDesigns exceeded our expectations with 
+          their innovative design solutions.</p>
+          <p class="p-down mt-3">~ Adekunle Tolu</p>
+        </div>
+
+        <div class="bottom-image text-center ">
+          <img src="assets/Frame 26085540.png" alt="bottom image">
+        </div>
+      </div>
+      </section>
+     </div>
+     <!-- FOOTER SECTION -->
+     <section class="footer-section py-5">
+      <div class="container">
+        <div class="row text-white g-5">
+        <!-- LEFT COLUMN -->
+        <div class="col-md-4 mb-4 mb-md-0" style="margin-left: 20px;">
+          <h4 class="fw-900">Bold<span class="spn">Designs</span></h4>
+          <p class="p-spn fw-400">Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+            Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, </p>
+        </div>
+        <!-- MIDDLE COLUMN -->
+       <div class="col-md-3 contact-column mb-4 mb-md-0 p-3" style="margin-left: 40px;">
+        <h5 class="fw-bold text-white">Contact</h5>
+        <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+23445678908</p>
+        <p class="mb-1"><i class="bi bi-envelope-fill me-2"></i>Bold designs@gmail.com</p>
+        <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Lagos, Nigeria</p>
+       </div>
+        
+       <!-- FOLLOW US COLUMN -->
+       <div class="col-md-3 follow-column p-3" style="margin-left: 40px;">
+        <h5>Follow Us</h5>
+        <p class="mb-1"><i class="bi bi-twitter me-2"></i>@Bolddesigns</p>
+        <p class="mb-1"><i class="bi bi-instagram me-2"></i>@Bolddesigns</p>
+        <p class="mb-1"><i class="bi bi-facebook me-2"></i>@Bolddesigns</p>
+       </div>
+        </div>
+        <hr class="my-4 text-white">
+        <div class="text-center text-white">Bolddesigns © 2024. All Right Reserved </div>
+      </div>
+     </section>
+     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+  </body>
+</html>
